@@ -1,0 +1,6 @@
+Reconstructing a 3D scene or object from a single 2D image is an inherently ill-posed problem. Without multiple views, algorithms must rely on learned priors or assumptions to infer depth and unseen surfaces.
+
+midas- trained with datasets like kitti nyu depth v2. kitti images are captured by stereo cameras using two or more cameras fixed at two angles to capture the depth, nyu depth depth images used RGB D cameras. some datasets uses Lidar projections
+        https://www.youtube.com/watch?v=sz30TDttIBA
+
+cut mix augmentation
