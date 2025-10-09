@@ -4,3 +4,7 @@ midas- trained with datasets like kitti nyu depth v2. kitti images are captured 
         https://www.youtube.com/watch?v=sz30TDttIBA
 
 cut mix augmentation
+
+depth anyhting v1 atruggles with transparent objects and fine details
+depth anyhting V2 model discards sensor images and only uses synthetic images(artifcially generated through graphics engines)
+                cons- distribution shift
