@@ -10,3 +10,5 @@ depth anyhting V2 model discards sensor images and only uses synthetic images(ar
                 cons- distribution shift
 
 marching cubes algorithm
+
+Poisson Surface Reconstruction, Ball Pivoting Algorithm (BPA), and DITTO (CVPR 2024),Poisson Surface Reconstruction, Ball Pivoting Algorithm (BPA), and DITTO (CVPR 2024),
