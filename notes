@@ -29,3 +29,22 @@ If you already have true metric depth → no learning needed; projection is dete
 If you only have RGB → you need a neural network to estimate depth first.
 
 Once you have depth, creating the point cloud is purely a mathematical projection.
+
+
+⚙️ 4️⃣ Contrast: Predicted Depth (e.g., Depth Anything, MiDaS, DPT)
+
+Depth from neural networks (monocular) is relative, because:
+
+A single RGB image does not contain absolute scale information.
+
+The network can only infer shape and relative distances based on training priors.
+
+So when you use Depth Anything v2, the depth values are not in meters — they’re unitless.
+
+You must align them to a real-world scale (for example, by:
+
+multiplying by a scale factor,
+
+aligning to a known metric depth map like NYU’s,
+
+or running scale alignment via ICP).
