@@ -12,3 +12,20 @@ depth anyhting V2 model discards sensor images and only uses synthetic images(ar
 marching cubes algorithm
 
 Poisson Surface Reconstruction, Ball Pivoting Algorithm (BPA), and DITTO (CVPR 2024),Poisson Surface Reconstruction, Ball Pivoting Algorithm (BPA), and DITTO (CVPR 2024),
+
+3. When Neural Networks Come Into Play
+
+The conversion from depth → 3D points is fixed geometry.
+But the depth map itself might come from:
+
+A depth sensor (LiDAR, Kinect, stereo camera, etc.) — physical measurement.
+
+A neural network, e.g. Depth Anything v2, that predicts depth from a single RGB image (monocular depth estimation).
+
+So:
+
+If you already have true metric depth → no learning needed; projection is deterministic.
+
+If you only have RGB → you need a neural network to estimate depth first.
+
+Once you have depth, creating the point cloud is purely a mathematical projection.
